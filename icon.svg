@@ -1,0 +1,23 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="128" height="128" rx="16" fill="#1e1e1e"/>
+  
+  <!-- Folder icon -->
+  <path d="M20 40 L20 96 L108 96 L108 50 L60 50 L50 40 Z" fill="#4A90E2" stroke="#2E5A87" stroke-width="2"/>
+  <path d="M20 40 L50 40 L60 50 L108 50" fill="none" stroke="#2E5A87" stroke-width="2"/>
+  
+  <!-- @ Symbol (large and prominent) -->
+  <text x="64" y="80" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#FFD700" text-anchor="middle">@</text>
+  
+  <!-- Small file paths representation -->
+  <line x1="30" y1="60" x2="45" y2="60" stroke="#90EE90" stroke-width="2" opacity="0.8"/>
+  <line x1="30" y1="68" x2="50" y2="68" stroke="#90EE90" stroke-width="2" opacity="0.8"/>
+  <line x1="30" y1="76" x2="40" y2="76" stroke="#90EE90" stroke-width="2" opacity="0.8"/>
+  
+  <line x1="83" y1="60" x2="98" y2="60" stroke="#90EE90" stroke-width="2" opacity="0.8"/>
+  <line x1="78" y1="68" x2="98" y2="68" stroke="#90EE90" stroke-width="2" opacity="0.8"/>
+  <line x1="88" y1="76" x2="98" y2="76" stroke="#90EE90" stroke-width="2" opacity="0.8"/>
+  
+  <!-- Arrow pointing out (extraction) -->
+  <path d="M64 90 L64 105 M59 100 L64 105 L69 100" stroke="#FFD700" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
