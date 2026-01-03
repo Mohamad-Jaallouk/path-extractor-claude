@@ -3,7 +3,8 @@
 	"displayName": "Path Extractor for Claude Code",
 	"description": "Extract all file paths from folders with @ prefix - optimized for batch file referencing in Claude Code and other AI coding assistants",
 	"version": "1.1.0",
-	"publisher": "your-publisher-name",
+	"publisher": "Mohamad-Jaallouk",
+	"icon": "icon.png",
 	"engines": {
 		"vscode": "^1.74.0"
 	},
@@ -23,12 +24,12 @@
 	],
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/YOUR_USERNAME/path-extractor-vscode"
+		"url": "https://github.com/Mohamad-Jaallouk/path-extractor-claude"
 	},
 	"bugs": {
-		"url": "https://github.com/YOUR_USERNAME/path-extractor-vscode/issues"
+		"url": "https://github.com/Mohamad-Jaallouk/path-extractor-claude/issues"
 	},
-	"homepage": "https://github.com/YOUR_USERNAME/path-extractor-vscode#readme",
+	"homepage": "https://github.com/Mohamad-Jaallouk/path-extractor-claude#readme",
 	"license": "MIT",
 	"activationEvents": [],
 	"main": "./src/extension.js",
@@ -56,6 +57,7 @@
 	},
 	"devDependencies": {
 		"@types/vscode": "^1.74.0",
+		"@vscode/vsce": "^3.7.1",
 		"vsce": "^2.15.0"
 	}
 }

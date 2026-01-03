@@ -2,7 +2,7 @@
 
 > **Supercharge your Claude Code workflow by referencing multiple files at once!**
 
-[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Marketplace-blue)](https://marketplace.visualstudio.com/items?itemName=your-publisher-name.path-extractor-claude)
+[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Marketplace-blue)](https://marketplace.visualstudio.com/items?itemName=Mohamad-Jaallouk.path-extractor-claude)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 🎯 Why This Extension?
@@ -53,7 +53,7 @@ Right-click folder → Extract Paths → Paste!
 ### From VSIX (Local Install)
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/path-extractor-vscode
+git clone https://github.com/Mohamad-Jaallouk/path-extractor-claude
 cd path-extractor-vscode
 
 # Install dependencies
@@ -137,7 +137,7 @@ Perfect for when you need to reference multiple related parts of your codebase a
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/path-extractor-vscode
+git clone https://github.com/Mohamad-Jaallouk/path-extractor-claude
 cd path-extractor-vscode
 
 # Install dependencies
@@ -162,7 +162,7 @@ Contributions are welcome! Feel free to:
 
 ## 📝 Changelog
 
-See [CHANGELOG.md](https://github.com/YOUR_USERNAME/path-extractor-vscode/blob/HEAD/CHANGELOG.md) for version history.
+See [CHANGELOG.md](https://github.com/Mohamad-Jaallouk/path-extractor-claude/blob/HEAD/CHANGELOG.md) for version history.
 
 ## 📄 License
 
@@ -176,8 +176,8 @@ MIT © [Your Name]
 
 ## 💬 Support
 
-- 🐛 [Report Issues](https://github.com/YOUR_USERNAME/path-extractor-vscode/issues)
-- 💡 [Request Features](https://github.com/YOUR_USERNAME/path-extractor-vscode/issues)
+- 🐛 [Report Issues](https://github.com/Mohamad-Jaallouk/path-extractor-claude/issues)
+- 💡 [Request Features](https://github.com/Mohamad-Jaallouk/path-extractor-claude/issues)
 - 🌟 If this saves you time, consider starring the repo!
 
 ---
